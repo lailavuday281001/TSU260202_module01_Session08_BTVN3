@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+
+.item {
+    width: calc(50% - 10px);
+    padding-top: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .item {
+        width: calc(100% - 10px);
+    }
+}
